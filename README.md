@@ -1,5 +1,5 @@
-# 💫 About Me:
-👋 Hi, I’m a passionate developer who loves turning ideas into real-world solutions.<br>💻 I enjoy building efficient, scalable, and user-friendly applications.<br>🌱 Always learning new technologies and improving my problem-solving skills.<br>🚀 Open to collaboration and exciting challenges.
+# About Me:
+👋 Hi, I’m a passionate developer who loves turning ideas into real-world solutions.<br>💻 I enjoy building efficient, scalable, and user-friendly applications.<br> Always learning new technologies and improving my problem-solving skills.<br>  Open to collaboration and exciting challenges.
 
 
 ## 🌐 Socials:
